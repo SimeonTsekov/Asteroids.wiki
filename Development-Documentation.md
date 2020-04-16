@@ -1,0 +1,45 @@
+# Platform :    
+  
+The project is built using Unity editor v.2019.3.3f1(64-bit) and C#.  
+  
+# Code Base:  
+[Code Base](https://github.com/SimeonTsekov/GameDev20202)
+  
+# Tools and requirements :  
+
+**Operating system**    
+* Windows: Windows 7 (SP1+) and Windows 10, 64-bit versions only ;  
+* macOS: Sierra 10.12.6+ ;  
+* Linux: Ubuntu 16.04, Ubuntu 18.04, and CentOS 7 ;  
+  
+**IDE**    
+Built-in Visual Studio.  
+  
+# **VCS and branching strategy:**  
+Git is used as a version control system. The branching strategy is Git flow. The master branch contains the last stable version alongside a build. The development branch branches from master, merges in it and contains the latest version. The feature branches branch off development and contain separate features. They are later merged in development. The bugfix branches branch off development or master and are merged back in development or master.  
+  
+# Setting up :  
+1. Download and install the Unity hub: https://store.unity.com/download ;  
+2. Open the hub and navigate to "Installs" ;  
+3. Click "Add" and check the listed versions ;  
+4. If v.2019.3.3f1 is not on the list go to https://unity3d.com/get-unity/download/archive and download it ;  
+5. Locate the package from the hub and install it.  
+
+# Building the project :  
+1. Clone the repository :  
+`git clone https://github.com/SimeonTsekov/GameDev20202.git`  
+2. Checkout "development" branch :  
+`git checkout development`  
+3. Pull the latest changes :  
+`git pull origin development`  
+   
+# Keybindings  
+Horizontal Movement - A/D  
+Vertical Movement - W/S    
+Primary Fire - Left Mouse Button   
+Blastwave - Right Mouse Button  
+Settings Menu - Esc  
+  
+# Other useful links:  
+[Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)  
+[Unity Manual](https://docs.unity3d.com/Manual/index.html)    
